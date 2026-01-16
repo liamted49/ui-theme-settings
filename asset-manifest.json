@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/ui-theme-settings/static/js/main.b6c61493.js",
+    "index.html": "/ui-theme-settings/index.html",
+    "main.b6c61493.js.map": "/ui-theme-settings/static/js/main.b6c61493.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.b6c61493.js"
+  ]
+}
